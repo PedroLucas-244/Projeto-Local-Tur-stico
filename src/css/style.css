@@ -1,0 +1,124 @@
+ .headline {
+     color: #E1624F;
+     font-size: 16px;
+     font-weight: bold;
+     text-transform: uppercase;
+ }
+
+ .container {
+     margin: 88px 80px 0px 80px;
+ }
+
+ ul{
+    padding-left: 20px;
+ }
+
+ ul li::marker{
+    color: black;
+ }
+
+ h3{
+    font-size: 28px;
+ }
+
+  img {
+     width: 100%;
+     border-radius: 28px;
+ }
+
+ .container .conheca-busan h1 {
+     font-size: 36px;
+ }
+
+ .container .busan-description {
+     margin-top: 40px;
+ }
+
+ .container .busan-description p {
+     text-align: center;
+ }
+
+ .container .divisor {
+     width: 100%;
+     height: 1px;
+     margin: 36px 0;
+     background-color: #d9d9d9;
+ }
+
+ .para-os-amantes-de-historia {
+    margin-top: 64px;
+ }
+
+ .para-os-amantes-de-historia h2{
+    font-size: 32px;
+    margin-bottom: 8px;
+ }
+
+ #templo-haedong{
+    margin-top: 64px;
+ }
+
+ #templo-haedong img{
+    height: 350px;
+    margin-bottom: 20px;
+ }
+
+ #templo-haedong p{
+    margin-bottom: 20px;
+ }
+
+ #templo-haedong ul li{
+    color: #0C51A7;
+    font-weight: bold;
+ }
+
+ #templo-beomeo{
+    margin-top: 48px;
+ }
+
+ #templo-beomeo img{
+    height: 350px;
+    margin-bottom: 20px;
+ }
+
+ #templo-beomeo p{
+    margin-bottom: 20px;
+ }
+
+ #templo-beomeo ul li{
+    color: #0C51A7;
+    font-weight: bold;
+ }
+
+ #parque-yongdusan{
+    margin-top: 48px;
+ }
+
+ #parque-yongdusan img{
+    height: 350px;
+    margin-bottom: 20px;
+ }
+
+ #parque-yongdusan p{
+    margin-bottom: 20px;
+ }
+
+#parque-yongdusan ul .casais{
+    color: #591B98;
+    font-weight: bold;
+}
+
+#parque-yongdusan ul .familias{
+    color: #E5245E;
+    font-weight: bold;
+}
+
+#parque-yongdusan ul .orcamento{
+    color: #E95E10;
+    font-weight: bold;
+}
+
+#footer{
+    margin: 80px 0px 40px;
+    text-align: center;
+}
